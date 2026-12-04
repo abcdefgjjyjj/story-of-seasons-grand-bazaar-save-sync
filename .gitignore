@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.sav
+Backups/
+pending-switch-upload/

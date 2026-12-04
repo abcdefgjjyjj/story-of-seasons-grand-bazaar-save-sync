@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>风之繁华集市 · 存档同步</value></data>
+  <data name="GameTitle" xml:space="preserve"><value>风之繁华集市</value></data>
+  <data name="Subtitle" xml:space="preserve"><value>在 Nintendo Switch 与电脑之间同步游戏存档</value></data>
+  <data name="Language" xml:space="preserve"><value>语言</value></data>
+  <data name="PcSaves" xml:space="preserve"><value>电脑存档</value></data>
+  <data name="SwitchSaves" xml:space="preserve"><value>Switch 存档</value></data>
+  <data name="ToPc" xml:space="preserve"><value>Switch → 电脑</value></data>
+  <data name="ToSwitch" xml:space="preserve"><value>电脑 → Switch</value></data>
+  <data name="Compare" xml:space="preserve"><value>比较存档</value></data>
+  <data name="SyncSelected" xml:space="preserve"><value>同步所选</value></data>
+  <data name="SelectDifferences" xml:space="preserve"><value>全选差异</value></data>
+  <data name="DetectUsb" xml:space="preserve"><value>检测 USB</value></data>
+  <data name="OpenBackups" xml:space="preserve"><value>打开备份</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>选择目录</value></data>
+  <data name="ChooseLocal" xml:space="preserve"><value>选择本地副本</value></data>
+  <data name="ColSelect" xml:space="preserve"><value>选择</value></data>
+  <data name="ColSlot" xml:space="preserve"><value>槽位</value></data>
+  <data name="ColPc" xml:space="preserve"><value>电脑</value></data>
+  <data name="ColSwitch" xml:space="preserve"><value>Switch</value></data>
+  <data name="ColPreview" xml:space="preserve"><value>同步结果预览</value></data>
+  <data name="UsbHelp" xml:space="preserve"><value>连接 Switch，在 DBI 启动 Run MTP responder，再点击「检测 USB」。</value></data>
+  <data name="UsbFound" xml:space="preserve"><value>已找到 Switch 存档。请选择方向并比较。</value></data>
+  <data name="ChooseUser" xml:space="preserve"><value>请选择要同步的 Switch 用户。</value></data>
+  <data name="DifferentFolders" xml:space="preserve"><value>请为两端选择不同的目录。</value></data>
+  <data name="ChoosePcDescription" xml:space="preserve"><value>选择直接包含 SaveData*.sav 的电脑存档目录。</value></data>
+  <data name="ChooseSwitchDescription" xml:space="preserve"><value>选择直接包含 Data* 的 Switch 导出目录。</value></data>
+  <data name="ChooseDirection" xml:space="preserve"><value>请选择方向并比较存档。</value></data>
+  <data name="SlotAuto" xml:space="preserve"><value>自动档</value></data>
+  <data name="SlotNumber" xml:space="preserve"><value>No.{0}</value></data>
+  <data name="Matching" xml:space="preserve"><value>一致</value></data>
+  <data name="Replace" xml:space="preserve"><value>可替换</value></data>
+  <data name="Add" xml:space="preserve"><value>可新增</value></data>
+  <data name="IncompleteSource" xml:space="preserve"><value>来源缺少完整槽位</value></data>
+  <data name="Present" xml:space="preserve"><value>有存档</value></data>
+  <data name="Incomplete" xml:space="preserve"><value>文件不全</value></data>
+  <data name="Empty" xml:space="preserve"><value>空</value></data>
+  <data name="CompareSummary" xml:space="preserve"><value>共 {0} 个槽位，{1} 个可同步。文件差异按 SHA-256 判断。</value></data>
+  <data name="CloseGame" xml:space="preserve"><value>请先退出电脑端游戏，再同步。</value></data>
+  <data name="GameRunning" xml:space="preserve"><value>电脑端游戏正在运行。请退出后重新扫描。</value></data>
+  <data name="KeepConnected" xml:space="preserve"><value>保持 USB 连接，直到回读校验完成。</value></data>
+  <data name="WindowsReplace" xml:space="preserve"><value>Windows 提示有同名文件时，请选择「复制和替换」。</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>确认同步</value></data>
+  <data name="ConfirmMessage" xml:space="preserve"><value>来源：{0}
+目标：{1}
+槽位：{2}
+
+本次会备份两端，再写入所选槽位。</value></data>
+  <data name="SyncSuccess" xml:space="preserve"><value>已同步并回读校验 {0} 个槽位。备份批次 {1}</value></data>
+  <data name="WorkingSwitch" xml:space="preserve"><value>正在备份、写入 Switch 并回读校验…</value></data>
+  <data name="Working" xml:space="preserve"><value>正在备份并同步…</value></data>
+  <data name="Reading" xml:space="preserve"><value>正在读取存档…</value></data>
+  <data name="OperationFailed" xml:space="preserve"><value>操作失败，详情见提示。</value></data>
+  <data name="PreferenceFailed" xml:space="preserve"><value>无法保存语言设置：{0}</value></data>
+  <data name="AlreadyOpen" xml:space="preserve"><value>存档同步工具已打开。</value></data>
+  <data name="SwitchNotFound" xml:space="preserve"><value>找不到 Switch。请用 USB 连接，并在 DBI 中启动 Run MTP responder。</value></data>
+  <data name="MultipleSwitches" xml:space="preserve"><value>检测到多台 Switch。请只连接本次同步使用的主机。</value></data>
+  <data name="SavesMissing" xml:space="preserve"><value>DBI 未显示「7: Saves」。请确认已经进入 MTP 模式并允许显示存档。</value></data>
+  <data name="GameSavesMissing" xml:space="preserve"><value>DBI 未找到这款游戏的存档。确认当前 Switch 系统及用户里已经玩过并保存一次。</value></data>
+  <data name="OddSwitchSize" xml:space="preserve"><value>Switch 存档为空或体积异常：{0}</value></data>
+  <data name="UsbLengthMismatch" xml:space="preserve"><value>USB 传输长度不符：{0}</value></data>
+  <data name="DuplicateFile" xml:space="preserve"><value>DBI 显示重复的存档文件：{0}</value></data>
+  <data name="SwitchSaveChanged" xml:space="preserve"><value>Switch 存档已变化，请重新扫描。</value></data>
+  <data name="DbiWriteError" xml:space="preserve"><value>DBI 拒绝写入 {0}（0x{1:X8}）：{2}</value></data>
+  <data name="SwitchVerifyFailed" xml:space="preserve"><value>Switch 回读校验失败：{0}。</value></data>
+  <data name="ReplaceVerifyFailed" xml:space="preserve"><value>Switch 同名文件替换未通过回读校验。</value></data>
+  <data name="ExplorerUnavailable" xml:space="preserve"><value>找不到 Windows 资源管理器接口。</value></data>
+  <data name="ExplorerSwitchMissing" xml:space="preserve"><value>资源管理器未显示本次扫描的 Switch。请在「此电脑」确认 Switch 和 7: Saves 可见。</value></data>
+  <data name="ExplorerFolderMissing" xml:space="preserve"><value>资源管理器无法定位 DBI 文件夹：{0}</value></data>
+  <data name="ExplorerCancelled" xml:space="preserve"><value>资源管理器取消了同名文件替换。</value></data>
+  <data name="BackupVerificationFailed" xml:space="preserve"><value>备份校验失败：{0}</value></data>
+  <data name="InvalidLocalSave" xml:space="preserve"><value>存档为空、体积异常或是链接：{0}</value></data>
+  <data name="DestinationChanged" xml:space="preserve"><value>同步期间目标存档发生变化：{0}</value></data>
+  <data name="WriteVerificationFailed" xml:space="preserve"><value>写入校验失败：{0}</value></data>
+  <data name="ChangedByProcess" xml:space="preserve"><value>文件已被其他程序更改。</value></data>
+  <data name="RolledBack" xml:space="preserve"><value>本次已写入的文件已回滚。</value></data>
+  <data name="RollbackFailed" xml:space="preserve"><value>部分文件未能回滚：{0}。</value></data>
+  <data name="FailureWithBackup" xml:space="preserve"><value>{0}
+{1}
+备份：{2}</value></data>
+  <data name="ChooseComplete" xml:space="preserve"><value>请选择来源文件齐全且有差异的槽位。</value></data>
+  <data name="PreviewStale" xml:space="preserve"><value>预览后所选槽位发生变化，请重新扫描。</value></data>
+  <data name="TargetVerifyFailed" xml:space="preserve"><value>目标回读校验未通过。</value></data>
+  <data name="SyncFailure" xml:space="preserve"><value>同步未通过校验。{0}
+本次两端备份：{1}</value></data>
+</root>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>風のグランドバザール セーブ同期</value></data>
+  <data name="GameTitle" xml:space="preserve"><value>風のグランドバザール</value></data>
+  <data name="Subtitle" xml:space="preserve"><value>Nintendo Switch と PC のセーブデータを同期</value></data>
+  <data name="Language" xml:space="preserve"><value>言語</value></data>
+  <data name="PcSaves" xml:space="preserve"><value>PC のセーブ</value></data>
+  <data name="SwitchSaves" xml:space="preserve"><value>Switch のセーブ</value></data>
+  <data name="ToPc" xml:space="preserve"><value>Switch → PC</value></data>
+  <data name="ToSwitch" xml:space="preserve"><value>PC → Switch</value></data>
+  <data name="Compare" xml:space="preserve"><value>セーブを比較</value></data>
+  <data name="SyncSelected" xml:space="preserve"><value>選択したスロットを同期</value></data>
+  <data name="SelectDifferences" xml:space="preserve"><value>差分をすべて選択</value></data>
+  <data name="DetectUsb" xml:space="preserve"><value>USB を検出</value></data>
+  <data name="OpenBackups" xml:space="preserve"><value>バックアップを開く</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>フォルダーを選択</value></data>
+  <data name="ChooseLocal" xml:space="preserve"><value>ローカルコピーを選択</value></data>
+  <data name="ColSelect" xml:space="preserve"><value>選択</value></data>
+  <data name="ColSlot" xml:space="preserve"><value>スロット</value></data>
+  <data name="ColPc" xml:space="preserve"><value>PC</value></data>
+  <data name="ColSwitch" xml:space="preserve"><value>Switch</value></data>
+  <data name="ColPreview" xml:space="preserve"><value>同期プレビュー</value></data>
+  <data name="UsbHelp" xml:space="preserve"><value>Switch を接続し、DBI で「Run MTP responder」を起動してから「USB を検出」を選択してください。</value></data>
+  <data name="UsbFound" xml:space="preserve"><value>Switch のセーブデータが見つかりました。同期方向を選んで比較してください。</value></data>
+  <data name="ChooseUser" xml:space="preserve"><value>同期する Switch ユーザーを選択してください。</value></data>
+  <data name="DifferentFolders" xml:space="preserve"><value>同期元と同期先には異なるフォルダーを選択してください。</value></data>
+  <data name="ChoosePcDescription" xml:space="preserve"><value>SaveData*.sav が入っている PC のセーブフォルダーを選択してください。</value></data>
+  <data name="ChooseSwitchDescription" xml:space="preserve"><value>Data* ファイルが入っている Switch のエクスポート先を選択してください。</value></data>
+  <data name="ChooseDirection" xml:space="preserve"><value>同期方向を選び、セーブデータを比較してください。</value></data>
+  <data name="SlotAuto" xml:space="preserve"><value>オートセーブ</value></data>
+  <data name="SlotNumber" xml:space="preserve"><value>No. {0}</value></data>
+  <data name="Matching" xml:space="preserve"><value>一致</value></data>
+  <data name="Replace" xml:space="preserve"><value>置き換え可能</value></data>
+  <data name="Add" xml:space="preserve"><value>追加可能</value></data>
+  <data name="IncompleteSource" xml:space="preserve"><value>同期元のファイルが不足</value></data>
+  <data name="Present" xml:space="preserve"><value>保存済み</value></data>
+  <data name="Incomplete" xml:space="preserve"><value>ファイル不足</value></data>
+  <data name="Empty" xml:space="preserve"><value>空き</value></data>
+  <data name="CompareSummary" xml:space="preserve"><value>スロット数 {0}  ·  同期可能 {1}  ·  SHA-256 で比較</value></data>
+  <data name="CloseGame" xml:space="preserve"><value>PC 版のゲームを終了してから同期してください。</value></data>
+  <data name="GameRunning" xml:space="preserve"><value>PC 版のゲームが起動中です。終了してからもう一度比較してください。</value></data>
+  <data name="KeepConnected" xml:space="preserve"><value>検証が完了するまで USB ケーブルを抜かないでください。</value></data>
+  <data name="WindowsReplace" xml:space="preserve"><value>Windows で同名ファイルの確認が表示されたら、コピーして置き換える項目を選択してください。</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>同期の確認</value></data>
+  <data name="ConfirmMessage" xml:space="preserve"><value>同期元: {0}
+同期先: {1}
+スロット: {2}
+
+両方のセーブデータをバックアップしてから、選択したスロットを書き込みます。</value></data>
+  <data name="SyncSuccess" xml:space="preserve"><value>同期・検証済み {0} スロット  ·  バックアップ: {1}</value></data>
+  <data name="WorkingSwitch" xml:space="preserve"><value>バックアップ、Switch への書き込み、検証を実行中…</value></data>
+  <data name="Working" xml:space="preserve"><value>バックアップと同期を実行中…</value></data>
+  <data name="Reading" xml:space="preserve"><value>セーブデータを読み込み中…</value></data>
+  <data name="OperationFailed" xml:space="preserve"><value>操作に失敗しました。詳細はダイアログを確認してください。</value></data>
+  <data name="PreferenceFailed" xml:space="preserve"><value>言語設定を保存できませんでした: {0}</value></data>
+  <data name="AlreadyOpen" xml:space="preserve"><value>セーブ同期ツールはすでに起動しています。</value></data>
+  <data name="SwitchNotFound" xml:space="preserve"><value>Switch が見つかりません。USB で接続し、DBI で「Run MTP responder」を起動してください。</value></data>
+  <data name="MultipleSwitches" xml:space="preserve"><value>複数の Switch が検出されました。同期する本体だけを接続してください。</value></data>
+  <data name="SavesMissing" xml:space="preserve"><value>DBI に「7: Saves」が表示されていません。MTP モードとセーブストレージの表示を確認してください。</value></data>
+  <data name="GameSavesMissing" xml:space="preserve"><value>このゲームのセーブデータが見つかりません。対象の Switch ユーザーでゲームを起動し、一度セーブしてください。</value></data>
+  <data name="OddSwitchSize" xml:space="preserve"><value>Switch のセーブファイルが空か、サイズが想定外です: {0}</value></data>
+  <data name="UsbLengthMismatch" xml:space="preserve"><value>USB 転送サイズが一致しません: {0}</value></data>
+  <data name="DuplicateFile" xml:space="preserve"><value>DBI に同名のセーブファイルが複数あります: {0}</value></data>
+  <data name="SwitchSaveChanged" xml:space="preserve"><value>Switch のセーブデータが変更されました。同期の前にもう一度比較してください。</value></data>
+  <data name="DbiWriteError" xml:space="preserve"><value>DBI で {0} を書き込めませんでした (0x{1:X8}): {2}</value></data>
+  <data name="SwitchVerifyFailed" xml:space="preserve"><value>Switch の読み戻し検証に失敗しました: {0}</value></data>
+  <data name="ReplaceVerifyFailed" xml:space="preserve"><value>Switch のファイルを置き換えた後の検証に失敗しました。</value></data>
+  <data name="ExplorerUnavailable" xml:space="preserve"><value>Windows のエクスプローラーを利用できません。</value></data>
+  <data name="ExplorerSwitchMissing" xml:space="preserve"><value>エクスプローラーで対象の Switch が見つかりません。「PC」に Switch と「7: Saves」が表示されているか確認してください。</value></data>
+  <data name="ExplorerFolderMissing" xml:space="preserve"><value>エクスプローラーで DBI フォルダーが見つかりません: {0}</value></data>
+  <data name="ExplorerCancelled" xml:space="preserve"><value>Windows のエクスプローラーでファイルの置き換えがキャンセルされました。</value></data>
+  <data name="BackupVerificationFailed" xml:space="preserve"><value>バックアップの検証に失敗しました: {0}</value></data>
+  <data name="InvalidLocalSave" xml:space="preserve"><value>セーブファイルが空か、サイズが想定外か、リンクです: {0}</value></data>
+  <data name="DestinationChanged" xml:space="preserve"><value>同期中に同期先のファイルが変更されました: {0}</value></data>
+  <data name="WriteVerificationFailed" xml:space="preserve"><value>書き込んだファイルの検証に失敗しました: {0}</value></data>
+  <data name="ChangedByProcess" xml:space="preserve"><value>別のプログラムがファイルを変更しました。</value></data>
+  <data name="RolledBack" xml:space="preserve"><value>今回書き込んだファイルを元に戻しました。</value></data>
+  <data name="RollbackFailed" xml:space="preserve"><value>一部のファイルを元に戻せませんでした: {0}</value></data>
+  <data name="FailureWithBackup" xml:space="preserve"><value>{0}
+{1}
+バックアップ: {2}</value></data>
+  <data name="ChooseComplete" xml:space="preserve"><value>同期元のファイルがそろっていて、差分のあるスロットを選択してください。</value></data>
+  <data name="PreviewStale" xml:space="preserve"><value>プレビュー後に選択したスロットが変更されました。もう一度比較してください。</value></data>
+  <data name="TargetVerifyFailed" xml:space="preserve"><value>同期先から読み戻したファイルが一致しませんでした。</value></data>
+  <data name="SyncFailure" xml:space="preserve"><value>同期の検証に失敗しました。{0}
+両方のバックアップ: {1}</value></data>
+</root>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>Grand Bazaar Save Sync</value></data>
+  <data name="GameTitle" xml:space="preserve"><value>Grand Bazaar</value></data>
+  <data name="Subtitle" xml:space="preserve"><value>Sync game saves between Nintendo Switch and PC</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="PcSaves" xml:space="preserve"><value>PC saves</value></data>
+  <data name="SwitchSaves" xml:space="preserve"><value>Switch saves</value></data>
+  <data name="ToPc" xml:space="preserve"><value>Switch → PC</value></data>
+  <data name="ToSwitch" xml:space="preserve"><value>PC → Switch</value></data>
+  <data name="Compare" xml:space="preserve"><value>Compare saves</value></data>
+  <data name="SyncSelected" xml:space="preserve"><value>Sync selected</value></data>
+  <data name="SelectDifferences" xml:space="preserve"><value>Select all differences</value></data>
+  <data name="DetectUsb" xml:space="preserve"><value>Detect USB</value></data>
+  <data name="OpenBackups" xml:space="preserve"><value>Open backups</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Choose folder</value></data>
+  <data name="ChooseLocal" xml:space="preserve"><value>Choose local copy</value></data>
+  <data name="ColSelect" xml:space="preserve"><value>Select</value></data>
+  <data name="ColSlot" xml:space="preserve"><value>Slot</value></data>
+  <data name="ColPc" xml:space="preserve"><value>PC</value></data>
+  <data name="ColSwitch" xml:space="preserve"><value>Switch</value></data>
+  <data name="ColPreview" xml:space="preserve"><value>Sync preview</value></data>
+  <data name="UsbHelp" xml:space="preserve"><value>Connect your Switch, start “Run MTP responder” in DBI, then select “Detect USB.”</value></data>
+  <data name="UsbFound" xml:space="preserve"><value>Switch saves found. Choose a direction and compare.</value></data>
+  <data name="ChooseUser" xml:space="preserve"><value>Choose the Switch user to sync.</value></data>
+  <data name="DifferentFolders" xml:space="preserve"><value>Choose different folders for the two sides.</value></data>
+  <data name="ChoosePcDescription" xml:space="preserve"><value>Choose the PC save folder containing the SaveData*.sav files.</value></data>
+  <data name="ChooseSwitchDescription" xml:space="preserve"><value>Choose the Switch export folder containing the Data* files.</value></data>
+  <data name="ChooseDirection" xml:space="preserve"><value>Choose a direction and compare saves.</value></data>
+  <data name="SlotAuto" xml:space="preserve"><value>Autosave</value></data>
+  <data name="SlotNumber" xml:space="preserve"><value>No. {0}</value></data>
+  <data name="Matching" xml:space="preserve"><value>Match</value></data>
+  <data name="Replace" xml:space="preserve"><value>Replace</value></data>
+  <data name="Add" xml:space="preserve"><value>Add</value></data>
+  <data name="IncompleteSource" xml:space="preserve"><value>Incomplete source slot</value></data>
+  <data name="Present" xml:space="preserve"><value>Saved</value></data>
+  <data name="Incomplete" xml:space="preserve"><value>Incomplete</value></data>
+  <data name="Empty" xml:space="preserve"><value>Empty</value></data>
+  <data name="CompareSummary" xml:space="preserve"><value>Slots found: {0}  ·  Ready to sync: {1}  ·  Compared using SHA-256</value></data>
+  <data name="CloseGame" xml:space="preserve"><value>Close the PC game before syncing.</value></data>
+  <data name="GameRunning" xml:space="preserve"><value>The PC game is running. Close it and compare again.</value></data>
+  <data name="KeepConnected" xml:space="preserve"><value>Keep the USB cable connected until verification completes.</value></data>
+  <data name="WindowsReplace" xml:space="preserve"><value>If Windows asks about a duplicate file, choose “Copy and Replace.”</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>Confirm sync</value></data>
+  <data name="ConfirmMessage" xml:space="preserve"><value>Source: {0}
+Destination: {1}
+Slots: {2}
+
+The tool will back up both sides before writing the selected slots.</value></data>
+  <data name="SyncSuccess" xml:space="preserve"><value>Slots synced and verified: {0}  ·  Backup: {1}</value></data>
+  <data name="WorkingSwitch" xml:space="preserve"><value>Backing up, writing to Switch, and verifying…</value></data>
+  <data name="Working" xml:space="preserve"><value>Backing up and syncing…</value></data>
+  <data name="Reading" xml:space="preserve"><value>Reading saves…</value></data>
+  <data name="OperationFailed" xml:space="preserve"><value>Operation failed. See the details in the dialog.</value></data>
+  <data name="PreferenceFailed" xml:space="preserve"><value>Could not save the language setting: {0}</value></data>
+  <data name="AlreadyOpen" xml:space="preserve"><value>Grand Bazaar Save Sync is already open.</value></data>
+  <data name="SwitchNotFound" xml:space="preserve"><value>Switch not found. Connect it by USB and start “Run MTP responder” in DBI.</value></data>
+  <data name="MultipleSwitches" xml:space="preserve"><value>More than one Switch was detected. Connect only the console you want to sync.</value></data>
+  <data name="SavesMissing" xml:space="preserve"><value>DBI is not showing “7: Saves.” Check that MTP mode is active and save storage is visible.</value></data>
+  <data name="GameSavesMissing" xml:space="preserve"><value>DBI did not find saves for this game. Launch the game and save at least once on the intended Switch user.</value></data>
+  <data name="OddSwitchSize" xml:space="preserve"><value>Switch save is empty or has an unexpected size: {0}</value></data>
+  <data name="UsbLengthMismatch" xml:space="preserve"><value>USB transfer size mismatch: {0}</value></data>
+  <data name="DuplicateFile" xml:space="preserve"><value>DBI reported a duplicate save file: {0}</value></data>
+  <data name="SwitchSaveChanged" xml:space="preserve"><value>Switch saves have changed. Compare again before syncing.</value></data>
+  <data name="DbiWriteError" xml:space="preserve"><value>DBI could not write {0} (0x{1:X8}): {2}</value></data>
+  <data name="SwitchVerifyFailed" xml:space="preserve"><value>Switch read-back verification failed: {0}</value></data>
+  <data name="ReplaceVerifyFailed" xml:space="preserve"><value>Verification failed after replacing files on Switch.</value></data>
+  <data name="ExplorerUnavailable" xml:space="preserve"><value>Windows File Explorer is unavailable.</value></data>
+  <data name="ExplorerSwitchMissing" xml:space="preserve"><value>File Explorer cannot find this Switch. Check that Switch and “7: Saves” are visible under “This PC.”</value></data>
+  <data name="ExplorerFolderMissing" xml:space="preserve"><value>File Explorer cannot locate the DBI folder: {0}</value></data>
+  <data name="ExplorerCancelled" xml:space="preserve"><value>File replacement was canceled in Windows File Explorer.</value></data>
+  <data name="BackupVerificationFailed" xml:space="preserve"><value>Backup verification failed: {0}</value></data>
+  <data name="InvalidLocalSave" xml:space="preserve"><value>Save is empty, has an unexpected size, or is a link: {0}</value></data>
+  <data name="DestinationChanged" xml:space="preserve"><value>The destination file changed during sync: {0}</value></data>
+  <data name="WriteVerificationFailed" xml:space="preserve"><value>Written file did not pass verification: {0}</value></data>
+  <data name="ChangedByProcess" xml:space="preserve"><value>Another program changed the file.</value></data>
+  <data name="RolledBack" xml:space="preserve"><value>Files written in this sync were rolled back.</value></data>
+  <data name="RollbackFailed" xml:space="preserve"><value>Some files could not be rolled back: {0}</value></data>
+  <data name="FailureWithBackup" xml:space="preserve"><value>{0}
+{1}
+Backup: {2}</value></data>
+  <data name="ChooseComplete" xml:space="preserve"><value>Select differing slots with complete source files.</value></data>
+  <data name="PreviewStale" xml:space="preserve"><value>The selected slots changed after the preview. Compare again.</value></data>
+  <data name="TargetVerifyFailed" xml:space="preserve"><value>The files read back from the destination did not match.</value></data>
+  <data name="SyncFailure" xml:space="preserve"><value>Sync verification failed. {0}
+Backup of both sides: {1}</value></data>
+</root>
